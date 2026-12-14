@@ -1,4 +1,4 @@
-# Hi, I'm Bao 👋 🎵 My profile picture is drawn by my dear younger sister ❤️
+# Hi there, I'm Bao 👋 🎵
 
 Software Engineer based in Melbourne 🇦🇺 — I love to build systems that actually work in the real world.
 
